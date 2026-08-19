@@ -1,0 +1,6 @@
+{
+  "name": "Apple iPod 20GB",
+  "description": "Convert old Android and iOS devices into an authentic Apple iPod with iconic click wheel, offline audio storage, hardware volume/brightness rockers, equalizer, haptic feedback, and retro color themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  overflow: hidden;
+  background-color: #09090b;
+}
+
+/* Custom iPod LCD Screen scrollbars */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.4);
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.7);
+}
+
+@keyframes bootBarFill {
+  0% { width: 4%; }
+  20% { width: 22%; }
+  45% { width: 50%; }
+  75% { width: 80%; }
+  92% { width: 94%; }
+  100% { width: 100%; }
+}
+
+@keyframes applePulse {
+  0%, 100% { transform: scale(1); opacity: 0.92; filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.4)); }
+  50% { transform: scale(1.04); opacity: 1; filter: drop-shadow(0 0 16px rgba(255, 255, 255, 0.8)); }
+}
+
+.animate-boot-progress {
+  animation: bootBarFill 2s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+}
+
+.animate-apple-pulse {
+  animation: applePulse 2s ease-in-out infinite;
+}
